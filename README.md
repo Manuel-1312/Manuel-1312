@@ -24,9 +24,11 @@ Two are in production: **GRIMZ**, a self-hosted penetration-testing platform wit
 
 An electronics technician by training, self-taught in security, with six years mentored inside real network infrastructure. I care about **zero-trust defaults, verifiable evidence, and fixing the root cause with the smallest possible change.**
 
+Outside security I run small experiments with the same rules: state the test before looking at the data, publish what comes out, including when nothing does.
+
 ## Portfolio
 
-Three kinds of work, kept apart on purpose: products people pay for, open-source tools I maintain, and things I built to learn.
+Three kinds of work, kept apart on purpose: products people pay for, open-source tools I maintain, and experiments I ran to learn or to test an idea.
 
 ### Commercial products · in production · closed source
 
@@ -51,10 +53,11 @@ How the critical parts work: **[architecture notes](ARCHITECTURE.md)** (evidence
 |---|---|---|
 | **[projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei/pull/8140)** | `*RawStringSlice.String()` dereferenced a nil receiver, so a template with no `Reference` could panic; added a nil-safe override with a test. `Go` | Merged |
 
-### Learning and experiments
+### Research and experiments
 
 | Project | What it is | State |
 |---|---|---|
+| **[pi-digit-dependencies](https://github.com/Manuel-1312/pi-digit-dependencies)** | Tests whether digits of π at arithmetically related positions (quadratic, cubic, prime-counting) depend on each other, across the first 10⁹ digits. Preregistered protocol, power calibrated before reading any digit, results frozen under SHA-256 manifests, then checked in three external audit rounds. `Python` · `NumPy` · `SciPy` | Null result on all six tests, reported as one |
 | **[personal-dictionary-of-ethical-hacking](https://github.com/Manuel-1312/personal-dictionary-of-ethical-hacking)** | A working reference of ethical-hacking concepts with a script launcher and CI. `Python` | Study notes, not a product |
 | **DEEPWIRE** | Recon platform: security-audited engine (scope bypass, CSRF, session revocation, rate limits); scans left through a Tailscale exit node so home infrastructure was never exposed. `Cloudflare Worker` · `Tailscale` · `AWS` | Retired October 2026 |
 | Older experiments | Early tools from when I was learning. | Archived and left as they were |
