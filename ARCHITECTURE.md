@@ -1,3 +1,7 @@
+```
+ARCHITECTURE(7)           TRACEZ · GRIMZ design notes           ARCHITECTURE(7)
+```
+
 # Architecture notes
 
 How the critical parts of my two production products work. The code is private (they are commercial), so these notes show the design decisions and the controls, not the implementation. Each diagram is followed by the reasons behind it.
@@ -105,3 +109,5 @@ flowchart TD
 - **Deny by default.** A target is refused unless the engagement explicitly allows it: the safe state is the default, not a warning the operator can click through.
 - **Licenses are signed, not looked up.** The client checks an Ed25519 signature bound to its machine, so a copied license file does not run elsewhere, and the issuer only signs after a Stripe webhook whose signature checks out.
 - **A kill-switch and per-target rate limits** sit between the scope decision and the tooling, so stopping an engagement does not depend on the operator closing the right window.
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · code is private, the reasoning is not</sub>

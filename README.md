@@ -13,8 +13,11 @@
   <a href="https://www.linkedin.com/in/manuel-sanchez-brito/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-manuel--sanchez--brito-1F6FEB?style=flat-square&labelColor=0D1117&logo=linkedin&logoColor=white"></a>
   <a href="mailto:nodo.automatizacion@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-contact-1F6FEB?style=flat-square&labelColor=0D1117&logo=gmail&logoColor=white"></a>
   <a href="https://no-do.dev"><img alt="Website" src="https://img.shields.io/badge/Web-no--do.dev-1F6FEB?style=flat-square&labelColor=0D1117&logo=cloudflare&logoColor=white"></a>
-  <img alt="Open to work" src="https://img.shields.io/badge/Open%20to-Security%20Eng%20·%20Product%20Security%20·%20Cloud%20Sec-2EA043?style=flat-square&labelColor=0D1117">
 </p>
+
+```
+MANUEL-1312(7)            security engineering · field notes            MANUEL-1312(7)
+```
 
 ## About
 
@@ -25,6 +28,17 @@ Two are in production: **GRIMZ**, a self-hosted penetration-testing platform wit
 An electronics technician by training, self-taught in security, with six years mentored inside real network infrastructure. I care about **zero-trust defaults, verifiable evidence, and fixing the root cause with the smallest possible change.**
 
 Outside security I run small experiments with the same rules: state the test before looking at the data, publish what comes out, including when nothing does.
+
+## .plan
+
+```
+$ cat ~/.plan                                         last updated 2026-12-15
+  tracez        53 open sources in the entity graph; reports signed + timestamped
+  lazyios       on PyPI, signed binaries for Windows, macOS, Linux
+  nuclei        nil-receiver panic fix merged upstream
+  pi-digits     v2.0.0-rc.1 public since 2026-12-07; six tests, no rejections
+  next          a remote or hybrid security engineering role
+```
 
 ## Portfolio
 
@@ -124,3 +138,5 @@ Hands-on work beside technicians with more than 15 years in the trade: board-lev
 **Open to remote or hybrid roles** in Security Engineering, Product Security and Cloud Security; also DevSecOps and Detection & Response.
 
 [LinkedIn](https://www.linkedin.com/in/manuel-sanchez-brito/) · [Email](mailto:nodo.automatizacion@gmail.com) · [no-do.dev](https://no-do.dev) · [CV (PDF)](Manuel-Sanchez-CV.pdf)
+
+<sub>Manuel Sánchez Brito · Murcia · 2026 · written by hand, verified by anyone</sub>
