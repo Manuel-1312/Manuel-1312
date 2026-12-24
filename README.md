@@ -13,7 +13,7 @@
 
 I research on my own, outside any institution or company, on questions I find hard to leave alone: the digits of π, the geometry of quantum entanglement, the wiring of a fly brain, a manuscript nobody can read.
 
-The rules are the same every time. State the test before looking at the data. Run controls that should fail. Publish what comes out, including when nothing does. So far, most of it is nothing, and I say so.
+I try to hold to the same rules. State the test before looking at the data, and say so when I didn't. Run controls that should fail. Publish what comes out, including when nothing does. So far, most of it is nothing, and I say so.
 
 My trade is security engineering. I trained as an electronics technician, taught myself security, and spent six years mentored inside real network infrastructure.
 
