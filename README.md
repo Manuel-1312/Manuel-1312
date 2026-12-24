@@ -5,55 +5,37 @@
 
 <div align="center">
 
-<sub>**Security Engineer** · offensive-security and OSINT/GEOINT products · Founder [@no-do.dev](https://no-do.dev) · Murcia, Spain (CET) · Remote-first</sub>
+<sub>**Independent researcher** · computation, physics simulations, old puzzles · **Security engineer** by trade · Murcia, Spain (CET)</sub>
 
 </div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/manuel-sanchez-brito/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-manuel--sanchez--brito-1F6FEB?style=flat-square&labelColor=0D1117&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:nodo.automatizacion@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-contact-1F6FEB?style=flat-square&labelColor=0D1117&logo=gmail&logoColor=white"></a>
-  <a href="https://no-do.dev"><img alt="Website" src="https://img.shields.io/badge/Web-no--do.dev-1F6FEB?style=flat-square&labelColor=0D1117&logo=cloudflare&logoColor=white"></a>
-</p>
-
-```
-MANUEL-1312(7)            security engineering · field notes            MANUEL-1312(7)
-```
-
 ## About
 
-I build offensive-security and OSINT/GEOINT products end to end: the product, the edge cloud that runs it, and the evidence that it does what it says. Malware analysis, DFIR, networks and hardware are the background I build on, not separate specialties.
+I research on my own, outside any institution or company, on questions I find hard to leave alone: the digits of π, the geometry of quantum entanglement, the wiring of a fly brain, a manuscript nobody can read.
 
-Two are in production: **GRIMZ**, a self-hosted penetration-testing platform with live billing and a deny-by-default scope engine, and **TRACEZ**, an OSINT and GEOINT SaaS on the Cloudflare edge with Ed25519-signed, RFC 3161-timestamped evidence. I also architected **DEEPWIRE**, a recon platform with private egress (retired in October 2026).
+The rules are the same every time. State the test before looking at the data. Run controls that should fail. Publish what comes out, including when nothing does. So far, most of it is nothing, and I say so.
 
-An electronics technician by training, self-taught in security, with six years mentored inside real network infrastructure. I care about **zero-trust defaults, verifiable evidence, and fixing the root cause with the smallest possible change.**
+My trade is security engineering. I trained as an electronics technician, taught myself security, and spent six years mentored inside real network infrastructure.
 
-Outside security I run small experiments with the same rules: state the test before looking at the data, publish what comes out, including when nothing does.
+## Research
 
-## .plan
+### Published
 
-```
-$ cat ~/.plan                                         last updated 2026-12-15
-  tracez        53 open sources in the entity graph; reports signed + timestamped
-  lazyios       on PyPI, signed binaries for Windows, macOS, Linux
-  nuclei        nil-receiver panic fix merged upstream
-  pi-digits     v2.0.0-rc.1 public since 2026-12-07; six tests, no rejections
-  next          a remote or hybrid security engineering role
-```
+| Project | Question | Result |
+|---|---|---|
+| **[pi-digit-dependencies](https://github.com/Manuel-1312/pi-digit-dependencies)** | Do digits of π at arithmetically related positions depend on each other? First 10⁹ digits, preregistered protocol, power calibrated before reading any digit. `Python` · `NumPy` · `SciPy` | No rejection in any of the six tests. AI tools assisted the design, code and audit, as declared in the manuscript. |
 
-## Portfolio
+### Finished or paused, not published yet
 
-Three kinds of work, kept apart on purpose: products people pay for, open-source tools I maintain, and experiments I ran to learn or to test an idea.
+| Project | Question | Where it stands |
+|---|---|---|
+| **Emergent dimension from entanglement** | Does the measurement-induced phase transition change the spectral dimension of a graph rebuilt from quantum correlations? 24,500 simulated circuits, up to 1,024 qubits. | Closed. No robust evidence of a dimensional change in the models and sizes tested. Not independently reproduced. |
+| **Fly brain simulation** | Can a published model of the fruit fly connectome be reproduced exactly on a GPU? | Simulator matches the Brian2 reference spike for spike in the 16 conditions tested, in float64. No new biological claim. |
+| **The 26-second microseism** | Is the narrow seismic peak attributed to the Gulf of Guinea visible in public data? | Reproduced at three stations, near 26.6 s. I did not locate the source. |
+| **Boyajian's star** | Do the published brightness dips survive a check against a control star? | Reproduced from Kepler data. The control star shows none. |
+| **Voynich manuscript** | What does it say? | Paused. Words deciphered: 0. |
 
-### Commercial products · in production · closed source
-
-| | |
-|---|---|
-| **[GRIMZ](https://grimz.no-do.dev)**<br><sub>Pentesting platform · founder & lead engineer · 2025–</sub> | Self-hosted product shipped end to end: license issuer, store, gated downloads, live Stripe billing. Deny-by-default scope engine with kill-switch, per-target rate limits, isolated Metasploit lab.<br><sub>Python · Flask · Stripe</sub> |
-| **[TRACEZ](https://tracez.no-do.dev)**<br><sub>OSINT/GEOINT SaaS · founder & lead engineer · 2025–</sub> | Entity graph over 53 sources with human-confirmed AI expansion; live map with aircraft and ship watches (AIS collector on a dedicated EU server), satellite imagery and GNSS integrity; two-stage map Q&A with cited sources and an MCP server. Ed25519-signed, RFC 3161-timestamped evidence with public verification. Google/GitHub SSO, passkeys, 2FA, Stripe billing. Mobile Lighthouse 99, CLS 0.<br><sub>TypeScript · Workers · D1 · R2 · Durable Objects · Node</sub> |
-
-How the critical parts work: **[architecture notes](ARCHITECTURE.md)** (evidence chain, prompt-injection-resistant map Q&A, aircraft and ship watches, licensing and scope control).
-
-### Open source · maintained
+## Open source · maintained
 
 | Project | What it is | State |
 |---|---|---|
@@ -61,49 +43,11 @@ How the critical parts work: **[architecture notes](ARCHITECTURE.md)** (evidence
 | **[minimeters-bridge](https://github.com/Manuel-1312/minimeters-bridge)** | Real-time audio metering (LUFS R128, FFT, true peak, correlation) streamed over WebSocket from WASAPI loopback. `Python` | Companion service for RealMeters |
 | **[realmeters-spotify](https://github.com/Manuel-1312/realmeters-spotify)** | Mastering-style audio visualizer for Spotify, a Spicetify custom app. `TypeScript` | Listed on the Spicetify Marketplace |
 
-### Upstream contributions
+## Upstream contributions
 
 | Project | Contribution | State |
 |---|---|---|
 | **[projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei/pull/8140)** | `*RawStringSlice.String()` dereferenced a nil receiver, so a template with no `Reference` could panic; added a nil-safe override with a test. `Go` | Merged |
-
-### Research and experiments
-
-| Project | What it is | State |
-|---|---|---|
-| **[pi-digit-dependencies](https://github.com/Manuel-1312/pi-digit-dependencies)** | Tests whether digits of π at arithmetically related positions (quadratic, cubic, prime-counting) depend on each other, across the first 10⁹ digits. Preregistered protocol, power calibrated before reading any digit, results frozen under SHA-256 manifests, then checked in three external audit rounds. `Python` · `NumPy` · `SciPy` | Null result on all six tests, reported as one |
-| **[personal-dictionary-of-ethical-hacking](https://github.com/Manuel-1312/personal-dictionary-of-ethical-hacking)** | A working reference of ethical-hacking concepts with a script launcher and CI. `Python` | Study notes, not a product |
-| **DEEPWIRE** | Recon platform: security-audited engine (scope bypass, CSRF, session revocation, rate limits); scans left through a Tailscale exit node so home infrastructure was never exposed. `Cloudflare Worker` · `Tailscale` · `AWS` | Retired October 2026 |
-| Older experiments | Early tools from when I was learning. | Archived and left as they were |
-
-### Security operations
-
-Full incident response on a real infostealer infection: malware analysis, C2 attribution, credential rotation. I run a Docker monitoring stack (Prometheus, Grafana, Uptime Kuma) with DNS filtering and a T-Pot honeypot. `Ghidra` · `Tshark` · `T-Pot` · `Docker`
-
-## Proof
-
-Claims a stranger can check without access to anything private:
-
-| Claim | How to check it |
-|---|---|
-| TRACEZ evidence is tamper-evident | Export a signed case report and check it on the [public verifier](https://tracez.no-do.dev/verify.html) with no account, or offline against the [published Ed25519 public key](https://api.tracez.no-do.dev/verify/key); the RFC 3161 timestamp token is downloadable too |
-| TRACEZ and GRIMZ are live, not mockups | [Status page](https://no-do.dev/status/) with 24 h uptime per service; [TRACEZ](https://tracez.no-do.dev) has a free plan, [GRIMZ](https://grimz.no-do.dev) a public store |
-| TRACEZ is fast on mobile | Run [PageSpeed Insights](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftracez.no-do.dev%2F) on the landing page |
-| lazyios binaries are what CI built | `gh attestation verify <binary> --repo Manuel-1312/lazyios` (build provenance) and `SHA256SUMS` on every [release](https://github.com/Manuel-1312/lazyios/releases); every push runs `lazyios --selftest` in [CI](https://github.com/Manuel-1312/lazyios/actions) |
-| realmeters-spotify is a real, listed app | Spicetify Marketplace → Apps → RealMeters (listed through the `spicetify-apps` topic) |
-
-```mermaid
-flowchart LR
-  U[Browser] --> P[Cloudflare Pages<br/>static app, strict CSP]
-  U --> W[Workers API<br/>Hono · TypeScript]
-  W --> D[(D1 · KV · R2)]
-  W --> DO[Durable Object<br/>platform watcher]
-  W --> AI[Workers AI<br/>two-stage queries]
-  W -->|Bearer, tunnel| V[AIS collector<br/>EU server · Node]
-  V --> S[aisstream.io]
-  W --> F[Open sources<br/>adsb.lol · FIRMS · USGS · STAC]
-```
-<sub>TRACEZ, simplified. Evidence is signed in the Worker and the public key is published, so anyone can verify a report without trusting the server. Component-level diagrams: [ARCHITECTURE.md](ARCHITECTURE.md).</sub>
 
 ## Skills
 
@@ -133,10 +77,16 @@ Hands-on work beside technicians with more than 15 years in the trade: board-lev
 
 **Languages** — Spanish (native) · French (upper-intermediate) · English (C1)
 
+## Separate from the above
+
+I also build security software under the name [no-do.dev](https://no-do.dev): TRACEZ (OSINT) and GRIMZ (authorised pentesting). It is a separate project and has no part in this research. Technical detail is in the [architecture notes](ARCHITECTURE.md).
+
 ## Contact
 
-**Open to remote or hybrid roles** in Security Engineering, Product Security and Cloud Security; also DevSecOps and Detection & Response.
+For research: questions, errors you found, or a failed reproduction are all welcome.
 
-[LinkedIn](https://www.linkedin.com/in/manuel-sanchez-brito/) · [Email](mailto:nodo.automatizacion@gmail.com) · [no-do.dev](https://no-do.dev) · [CV (PDF)](Manuel-Sanchez-CV.pdf)
+For work: open to remote or hybrid roles in Security Engineering, Product Security and Cloud Security.
 
-<sub>Manuel Sánchez Brito · Murcia · 2026 · written by hand, verified by anyone</sub>
+[LinkedIn](https://www.linkedin.com/in/manuel-sanchez-brito/) · [Email](mailto:nodo.automatizacion@gmail.com) · [CV (PDF)](Manuel-Sanchez-CV.pdf)
+
+<sub>Manuel Sánchez Brito · Murcia · 2026</sub>
