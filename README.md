@@ -1,6 +1,6 @@
 <!-- Banner: assets/banner.svg — single theme-invariant SVG committed under assets/. -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/manuel-sanchez-brito/"><img src="assets/banner.svg" width="100%" alt="Manuel Sánchez Brito — Security Engineer · Offensive security · OSINT/GEOINT · Edge cloud · Murcia, Spain · Remote-first"></a>
+  <a href="https://www.linkedin.com/in/manuel-sanchez-brito/"><img src="assets/banner.svg" width="100%" alt="Manuel Sánchez Brito, independent researcher. Computation, physics simulations and old puzzles. Murcia, Spain."></a>
 </p>
 
 <div align="center">
