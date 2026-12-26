@@ -1,12 +1,12 @@
 ```
-MANUEL-1312(7)                 security engineering                 MANUEL-1312(7)
+MANUEL-1312(7)      security engineering      MANUEL-1312(7)
 
-manuel sánchez brito - ios traffic analysis, malware reverse engineering, osint tooling
+manuel-1312 - ios traffic, malware analysis, osint tooling
 ```
 
 # Manuel Sánchez Brito
 
-I'm a security engineer in Murcia, Spain. I build [lazyios](https://github.com/Manuel-1312/lazyios), a terminal app that shows which servers the apps on an iPhone talk to. I also reverse engineer malware; my [CV](Manuel-Sanchez-CV.pdf) covers a case that went from a Go loader to the Salat Stealer family. I'm open to remote or hybrid work: [LinkedIn](https://www.linkedin.com/in/manuel-sanchez-brito/), [email](mailto:nodo.automatizacion@gmail.com).
+I'm a security engineer in Murcia, Spain. I build [lazyios](https://github.com/Manuel-1312/lazyios), a terminal app that shows which servers the apps on an iPhone talk to. I also reverse engineer malware: [this analysis](https://github.com/Manuel-1312/salat-stealer-analysis) goes from an obfuscated Go loader to the Salat Stealer family. I'm open to remote or hybrid work: [LinkedIn](https://www.linkedin.com/in/manuel-sanchez-brito/), [email](mailto:nodo.automatizacion@gmail.com), [CV](Manuel-Sanchez-CV.pdf).
 
 ## lazyios: iPhone traffic by app, over USB
 
@@ -49,6 +49,7 @@ Claude designed the index sets, wrote the code, ran the statistics and drafted t
 | Skill | Evidence |
 |---|---|
 | Python, packet parsing (pcap, DNS, TLS) | [lazyios `parsing.py`](https://github.com/Manuel-1312/lazyios/blob/main/src/lazyios/parsing.py) and its [tests](https://github.com/Manuel-1312/lazyios/blob/main/tests/test_parsing.py) |
+| Malware reverse engineering, YARA and Sigma rules | [Salat Stealer analysis](https://github.com/Manuel-1312/salat-stealer-analysis) and its [rules](https://github.com/Manuel-1312/salat-stealer-analysis/tree/main/rules) |
 | Release security: checksums, provenance, trusted publishing | [lazyios `release.yml`](https://github.com/Manuel-1312/lazyios/blob/main/.github/workflows/release.yml) |
 | TypeScript and React | [realmeters-spotify `src/`](https://github.com/Manuel-1312/realmeters-spotify/tree/main/src) |
 | Go | [nuclei #8140](https://github.com/projectdiscovery/nuclei/pull/8140) |
